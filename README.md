@@ -2,9 +2,9 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Astra Effort: níveis de esforço na prática](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-astra-effort/guia/)
+[![Astra Effort: níveis de esforço na prática](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-astra-effort/guia/index.html)
 
-**[Abrir o guia de uso](https://linnoff88-dev.github.io/arckhe-astra-effort/guia/)** · **[Ler o guia completo](https://linnoff88-dev.github.io/arckhe-astra-effort/guia/leitura.html)** · **[Baixar o PDF em português](Astra-Effort-Guia-pt-BR.pdf)**
+**[Abrir o guia de uso](https://linnoff88-dev.github.io/arckhe-astra-effort/guia/index.html)** · **[Ler o guia completo](https://linnoff88-dev.github.io/arckhe-astra-effort/guia/leitura.html)** · **[Baixar o PDF em português](Astra-Effort-Guia-pt-BR.pdf)**
 
 Edição em português do **GPT-6 Astra Effort Super Guide**, de Mark Kashef / Early AI Dopters: sete primeiras tentativas documentadas, dez prompts reutilizáveis, quadros editáveis e um método para comparar níveis de esforço no seu trabalho.
 
