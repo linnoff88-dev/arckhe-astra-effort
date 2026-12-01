@@ -2,9 +2,9 @@
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
-[![Astra Effort: levels of effort in practice](capa/capa.png)](https://linnoff88-dev.github.io/
+[![Astra Effort: levels of effort in practice](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-astra-effort/
 
-**[Open the user guide](https://linnoff88-dev.github.io/ Â· **[Read the full guide](https://linnoff88-dev.github.io/ Â· **[Download the PDF in Portuguese](Astra-Effort-Guia-pt-BR.pdf)**
+**[Open the user guide](https://linnoff88-dev.github.io/arckhe-astra-effort/ Â· **[Read the full guide](https://linnoff88-dev.github.io/arckhe-astra-effort/ Â· **[Download the PDF in Portuguese](Astra-Effort-Guia-pt-BR.pdf)**
 
 Portuguese edition of the **GPT-6 Astra Effort Super Guide**, by Mark Kashef / Early AI Dopters: seven documented first attempts, ten reusable prompts, editable canvases, and a method for comparing effort levels in your work.
 
@@ -20,7 +20,7 @@ The project brings together the kitâ€™s translation and supplementary mater
 
 Medium was the author's initial preference **for this research and build task**. Times are individual observations; processed tokens include cached input and **do not represent financial cost**. Ultra was the condition with delegation enabled.
 
-**See also:** [Effort in practice](https://linnoff88-dev.github.io/ in the `modelos` repository. The page cross-references these data with a Claude Opus 5.5 test at each effort level. It is an external reference and does not change this translation.
+**See also:** [Effort in practice](https://linnoff88-dev.github.io/arckhe-astra-effort/ in the `modelos` repository. The page cross-references these data with a Claude Opus 5.5 test at each effort level. It is an external reference and does not change this translation.
 
 ## Library
 
@@ -50,7 +50,7 @@ The [translation glossary](docs/TRADUCAO.md) explains the translation choices an
 There are no dependencies for reading the material or serving the generated files:
 
 ```bash
-git clone https://github.com/linnoff88-dev/astra-effort.git
+git clone https://github.com/linnoff88-dev/arckhe-astra-effort.git
 cd astra-effort
 python3 -m http.server 8000
 ```

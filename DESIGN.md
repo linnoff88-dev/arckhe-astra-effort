@@ -2,17 +2,17 @@
 name: Astra Effort
 description: Guia ARCKH� em português com referência visual de robô preto e dourado.
 colors:
-  primary: "#E2A23B"
+  primary: "#6C67BD"
   primary-light-theme: "#85520d"
-  background: "#0c0c10"
-  surface: "#14141b"
-  card: "#16161e"
-  line: "#272730"
-  text: "#e9e9ee"
-  muted: "#9a9aa6"
-  ARCKH�: "#38bdf8"
+  background: "#0a0a14"
+  surface: "#14141f"
+  card: "#1a1a2e"
+  line: "#26263a"
+  text: "#e8e6e0"
+  muted: "#9a97a8"
+  ARCKH�: "#697B93"
   pro: "#cbd5e1"
-  background-light: "#f6f7f9"
+  background-light: "#0a0a14"
   text-light: "#1a1a22"
 typography:
   display:
@@ -63,9 +63,9 @@ O projeto usa o template estabelecido da skill projetos-landing-guia, com a imag
 
 ## Colors
 
-�,mbar destaca ações e links; sky identifica ARCKH� AI e a cor PRO identifica o catálogo. O tema claro usa fundo #f6f7f9, texto #1a1a22, secundário #5b5b68, linhas #e1e3ea, ARCKH� #0369a1 e PRO #b45309. O âmbar claro efetivo é #85520d, após override de acessibilidade.
+�,mbar destaca ações e links; sky identifica ARCKH� AI e a cor PRO identifica o catálogo. O tema claro usa fundo #0a0a14, texto #1a1a22, secundário #5b5b68, linhas #e1e3ea, ARCKH� #697B93 e PRO #b45309. O âmbar claro efetivo é #85520d, após override de acessibilidade.
 
-Botões sólidos e números de etapas no tema claro usam texto branco: contraste medido de 6,54:1. Links permanecem âmbar escuro. O foco usa #f0c070 no tema escuro e #775013 no claro.
+Botões sólidos e números de etapas no tema claro usam texto branco: contraste medido de 6,54:1. Links permanecem âmbar escuro. O foco usa #AA85B1 no tema escuro e #775013 no claro.
 
 ## Typography
 

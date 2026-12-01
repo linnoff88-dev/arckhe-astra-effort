@@ -2,9 +2,9 @@
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-[![Astra Effort: niveles de esfuerzo en la prêÂ¡ctica](capa/capa.png)](https://linnoff88-dev.github.io/
+[![Astra Effort: niveles de esfuerzo en la prêÂ¡ctica](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-astra-effort/
 
-**[Abrir la guêÂ­a de uso](https://linnoff88-dev.github.io/ êÂ· **[Leer la guêÂ­a completa](https://linnoff88-dev.github.io/ êÂ· **[Descargar el PDF en portuguêÂ©s](Astra-Effort-Guia-pt-BR.pdf)**
+**[Abrir la guêÂ­a de uso](https://linnoff88-dev.github.io/arckhe-astra-effort/ êÂ· **[Leer la guêÂ­a completa](https://linnoff88-dev.github.io/arckhe-astra-effort/ êÂ· **[Descargar el PDF en portuguêÂ©s](Astra-Effort-Guia-pt-BR.pdf)**
 
 EdiciêÂ³n en portuguêÂ©s de **GPT-6 Astra Effort Super Guide**, de Mark Kashef / Early AI Dopters: siete primeros intentos documentados, diez prompts reutilizables, cuadros editables y un mêÂ©todo para comparar niveles de esfuerzo en tu trabajo.
 
@@ -20,7 +20,7 @@ El proyecto reêÂºne la traducciêÂ³n del kit y materiales complementari
 
 Medium fue la preferencia inicial del autor **para esta tarea de investigaciêÂ³n y desarrollo**. Los tiempos son observaciones individuales; los tokens procesados incluyen entradas en cachêÂ© y **no representan un costo financiero**. Ultra fue la condiciêÂ³n con delegaciêÂ³n habilitada.
 
-**Consulta tambiêÂ©n:** [Esfuerzo en la prêÂ¡ctica](https://linnoff88-dev.github.io/ en el repositorio `modelos`. La pêÂ¡gina cruza estos datos con una prueba de Claude Opus 5.5 por nivel de esfuerzo. Es una referencia externa y no modifica esta traducciêÂ³n.
+**Consulta tambiêÂ©n:** [Esfuerzo en la prêÂ¡ctica](https://linnoff88-dev.github.io/arckhe-astra-effort/ en el repositorio `modelos`. La pêÂ¡gina cruza estos datos con una prueba de Claude Opus 5.5 por nivel de esfuerzo. Es una referencia externa y no modifica esta traducciêÂ³n.
 
 ## Biblioteca
 
@@ -50,7 +50,7 @@ El [glosario de la traducciêÂ³n](docs/TRADUCAO.md) explica las decisiones y
 No se necesitan dependencias para leer el material ni para servir los archivos ya generados:
 
 ```bash
-git clone https://github.com/linnoff88-dev/astra-effort.git
+git clone https://github.com/linnoff88-dev/arckhe-astra-effort.git
 cd astra-effort
 python3 -m http.server 8000
 ```

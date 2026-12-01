@@ -24,7 +24,7 @@ Para uma anêÂ¡lise mais detalhada, forneêÂ§a tambêÂ©m evidence/re
 
 ## PêÂ¡gina pêÂºblica
 
-[Guia de uso ARCKHê](https://linnoff88-dev.github.io/
+[Guia de uso ARCKHê](https://linnoff88-dev.github.io/arckhe-astra-effort/
 
 Material interativo original do vêÂ­deo: https://astra-field-guide.markkashef.chatgpt.site/
 
