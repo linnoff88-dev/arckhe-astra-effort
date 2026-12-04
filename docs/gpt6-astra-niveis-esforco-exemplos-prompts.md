@@ -8,16 +8,16 @@ O objetivo era descobrir se:
 
 - mais esforço gera melhor resultado;
 - mais esforço gera mais autonomia;
-- mais esforço reduz a necessidade de intervençêo humana;
+- mais esforço reduz a necessidade de intervenção humana;
 - mais esforço compensa o aumento de tempo e consumo de tokens.
 
-A conclusêo prática do teste é:
+A conclusão prática do teste é:
 
 > **Astra Medium é o melhor equilíbrio para a maioria dos trabalhos.**
 
 High pode valer quando você realmente quer um pouco mais de profundidade, mas **Extra High, Max e Ultra raramente justificaram o aumento de tempo e tokens**.
 
-Mais esforço nêo significou necessariamente:
+Mais esforço não significou necessariamente:
 
 - mais eficiência;
 - mais pesquisa;
@@ -49,8 +49,8 @@ Mais esforço nêo significou necessariamente:
 - Aproximadamente 40 minutos
 - Cerca de 14 milhões de tokens
 - Resultado mais detalhado
-- Melhor organizaçêo das evidências
-- Pequeno ganho de qualidade em relaçêo ao Medium
+- Melhor organização das evidências
+- Pequeno ganho de qualidade em relação ao Medium
 
 ### Astra Extra High
 
@@ -64,18 +64,18 @@ Mais esforço nêo significou necessariamente:
 - Aproximadamente 46 minutos
 - Cerca de 10 milhões de tokens
 - Website mais polido
-- Nêo apresentou ganho proporcional ao tempo utilizado
+- Não apresentou ganho proporcional ao tempo utilizado
 
 ### Astra Ultra
 
 - Aproximadamente 42 minutos
 - Cerca de 22 milhões de tokens
 - Uso de subagentes
-- Resultado final nêo ficou radicalmente superior aos demais níveis
+- Resultado final não ficou radicalmente superior aos demais níveis
 
 ### GPT-6 Sol High
 
-Usado como grupo de comparaçêo:
+Usado como grupo de comparação:
 
 - Aproximadamente 32 minutos
 - Cerca de 6 milhões de tokens
@@ -105,7 +105,7 @@ Empresas de limpeza comercial.
 
 ### Problema
 
-Tarefas de limpeza que nêo foram executadas corretamente.
+Tarefas de limpeza que não foram executadas corretamente.
 
 ### Produto
 
@@ -143,7 +143,7 @@ Sistema para:
 - identificar trabalho adicional;
 - calcular preço;
 - gerar estimativa;
-- registrar aprovaçêo do cliente;
+- registrar aprovação do cliente;
 - armazenar o histórico.
 
 ### Possível moat
@@ -166,11 +166,11 @@ Empresas de limpeza residencial.
 
 ### Problema
 
-Uma equipe nêo consegue comparecer a um atendimento.
+Uma equipe não consegue comparecer a um atendimento.
 
 ### Exemplo
 
-**7h42 — a van da equipe nêo liga. Existem duas visitas programadas. Quem pode assumir?**
+**7h42 — a van da equipe não liga. Existem duas visitas programadas. Quem pode assumir?**
 
 ### Produto
 
@@ -201,17 +201,17 @@ Empresas de reformas.
 
 ### Problema
 
-Serviços extras solicitados pelo cliente durante uma reforma acabam nêo sendo cobrados.
+Serviços extras solicitados pelo cliente durante uma reforma acabam não sendo cobrados.
 
 ### Produto
 
 Sistema para acompanhar:
 
-**pedido extra → aprovaçêo → execuçêo → faturamento**
+**pedido extra → aprovação → execução → faturamento**
 
 ### Objetivo
 
-Evitar perda de receita causada por trabalhos adicionais nêo documentados ou esquecidos.
+Evitar perda de receita causada por trabalhos adicionais não documentados ou esquecidos.
 
 ---
 
@@ -227,8 +227,8 @@ Manter em um único registro:
 
 - escopo adicional;
 - preço;
-- aprovaçêo;
-- execuçêo;
+- aprovação;
+- execução;
 - cobrança.
 
 ### Possível moat
@@ -236,8 +236,8 @@ Manter em um único registro:
 O modelo sugeriu algo além do software:
 
 - processo adotado pela equipe;
-- configuraçêo inicial;
-- integraçêo com rotina financeira;
+- configuração inicial;
+- integração com rotina financeira;
 - indicações de contadores/bookkeepers.
 
 ---
@@ -256,9 +256,9 @@ O sistema registra e aprova alterações na obra antes de o trabalho começar.
 
 Fluxo:
 
-**cliente pede alteraçêo → empresa calcula → cliente aprova → trabalho é executado → alteraçêo é faturada**
+**cliente pede alteração → empresa calcula → cliente aprova → trabalho é executado → alteração é faturada**
 
-Apesar do alto consumo de tokens, o resultado nêo ficou radicalmente superior aos níveis Medium e High.
+Apesar do alto consumo de tokens, o resultado não ficou radicalmente superior aos níveis Medium e High.
 
 ---
 
@@ -268,7 +268,7 @@ Apesar do alto consumo de tokens, o resultado nêo ficou radicalmente superior a
 Encontre uma oportunidade relevante de SaaS para proprietários de pequenas
 empresas de serviços com equipes entre 2 e 20 funcionários.
 
-Eu ainda nêo escolhi:
+Eu ainda não escolhi:
 
 - o setor;
 - o problema;
@@ -283,7 +283,7 @@ Compare as três e escolha a melhor.
 
 ---
 
-# Prompt de pesquisa e validaçêo
+# Prompt de pesquisa e validação
 
 ```text
 Pesquise X e Reddit procurando discussões reais de clientes.
@@ -293,7 +293,7 @@ Identifique:
 - frustrações recorrentes;
 - problemas repetidos;
 - soluções improvisadas utilizadas atualmente;
-- sinais de disposiçêo para pagar;
+- sinais de disposição para pagar;
 - evidências contrárias à ideia.
 
 Analise também três alternativas ou concorrentes existentes.
@@ -309,14 +309,14 @@ Esta é uma das instruções mais importantes do experimento.
 Assuma que clientes e concorrentes também têm acesso ao GPT-6 Astra
 e conseguem reproduzir software competente rapidamente.
 
-Portanto, nêo escolha uma oportunidade que possa simplesmente ser
+Portanto, não escolha uma oportunidade que possa simplesmente ser
 "vibe coded" durante um fim de semana.
 
 Procure uma oportunidade que tenha alguma forma real de vantagem
 competitiva ou moat.
 ```
 
-Essa instruçêo muda a pergunta de:
+Essa instrução muda a pergunta de:
 
 > **Que software posso criar?**
 
@@ -351,7 +351,7 @@ Depois da pesquisa:
 
 ---
 
-# Prompt de autoverificaçêo
+# Prompt de autoverificação
 
 ```text
 Consigo rastrear as evidências que justificam essa ideia?
@@ -395,7 +395,7 @@ Execute exatamente o mesmo prompt nas três threads simultaneamente.
 
 Monitore o progresso das três execuções.
 
-Nêo altere o contexto, ferramentas ou condições entre os testes.
+Não altere o contexto, ferramentas ou condições entre os testes.
 ```
 
 Isso permite fazer testes A/B entre níveis de esforço sem precisar executar tudo manualmente.
@@ -404,13 +404,13 @@ Isso permite fazer testes A/B entre níveis de esforço sem precisar executar tu
 
 # Estratégia prática recomendada
 
-A principal conclusêo é:
+A principal conclusão é:
 
-> **Nêo aumente o nível de esforço automaticamente. Melhore primeiro o contexto, os critérios e o prompt.**
+> **Não aumente o nível de esforço automaticamente. Melhore primeiro o contexto, os critérios e o prompt.**
 
 Em muitos casos:
 
-**Medium + bom contexto + uma segunda instruçêo de melhoria**
+**Medium + bom contexto + uma segunda instrução de melhoria**
 
 pode ser melhor e muito mais econômico que:
 
@@ -425,7 +425,7 @@ pode ser melhor e muito mais econômico que:
 Bom para:
 
 - tarefas rápidas;
-- transformaçêo simples;
+- transformação simples;
 - pequenas alterações;
 - respostas diretas.
 
@@ -433,12 +433,12 @@ Bom para:
 
 Bom para:
 
-- programaçêo;
-- criaçêo de projetos;
+- programação;
+- criação de projetos;
 - análise;
 - pesquisa;
 - planejamento;
-- criaçêo de sites;
+- criação de sites;
 - agentes;
 - automações.
 
@@ -451,7 +451,7 @@ Use quando:
 - a tarefa é complexa;
 - existem várias restrições;
 - a qualidade é mais importante que velocidade;
-- você quer mais análise e verificaçêo.
+- você quer mais análise e verificação.
 
 ## Extra High / Max / Ultra
 
@@ -463,7 +463,7 @@ Reserve para situações onde exista uma justificativa clara, como:
 - pesquisa muito profunda;
 - tarefas com muitas dependências.
 
-Nêo use automaticamente apenas porque está disponível.
+Não use automaticamente apenas porque está disponível.
 
 ---
 
@@ -488,21 +488,21 @@ Isso envolve definir:
 5. fontes;
 6. critérios de sucesso;
 7. entregáveis;
-8. critérios de validaçêo;
+8. critérios de validação;
 9. nível de esforço;
 10. momento de revisar ou interromper.
 
 ---
 
-# Gestêo da superinteligência
+# Gestão da superinteligência
 
-A liçêo pode ser resumida assim:
+A lição pode ser resumida assim:
 
-> **Nêo precisamos necessariamente mandar a IA pensar mais. Precisamos aprender a definir objetivo, evidências, restrições, entregáveis e critérios de validaçêo.**
+> **Não precisamos necessariamente mandar a IA pensar mais. Precisamos aprender a definir objetivo, evidências, restrições, entregáveis e critérios de validação.**
 
-Isso aproxima o uso de IA da gestêo de uma equipe altamente especializada.
+Isso aproxima o uso de IA da gestão de uma equipe altamente especializada.
 
-Você nêo precisa ser mais inteligente que o agente.
+Você não precisa ser mais inteligente que o agente.
 
 Você precisa saber:
 
@@ -511,7 +511,7 @@ Você precisa saber:
 - quais recursos ele pode usar;
 - quais limites existem;
 - como avaliar o trabalho;
-- quando pedir uma segunda versêo;
+- quando pedir uma segunda versão;
 - quando interromper;
 - quando aceitar o resultado.
 
@@ -523,6 +523,6 @@ Você precisa saber:
 
 **Critérios > quantidade de tokens.**
 
-**Validaçêo > confiança cega.**
+**Validação > confiança cega.**
 
-**Gestêo da IA > simplesmente escrever prompts.**
+**Gestão da IA > simplesmente escrever prompts.**

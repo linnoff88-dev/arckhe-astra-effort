@@ -24,13 +24,13 @@
   },
   "components": [
     {
-      "name": "Botêo primário",
+      "name": "Botão primário",
       "kind": "button",
       "html": "<button class=\"ds-primary\">Ler o guia</button>",
       "css": ".ds-primary{background:var(--amb,#6C67BD);color:#1a1206;border:0;border-radius:10px;padding:.6em 1.05em;font:600 16px Sora,sans-serif;cursor:pointer}.ds-primary:hover{filter:brightness(1.05)}:focus-visible{outline:3px solid var(--focus,#AA85B1);outline-offset:4px}"
     },
     {
-      "name": "Botêo secundário",
+      "name": "Botão secundário",
       "kind": "button",
       "html": "<button class=\"ds-ghost\">Comparar resultados</button>",
       "css": ".ds-ghost{background:transparent;color:var(--txt,#e8e6e0);border:1px solid var(--line,#26263a);border-radius:10px;padding:.6em 1.05em;font:600 16px Sora,sans-serif;cursor:pointer}.ds-ghost:hover{border-color:var(--amb,#6C67BD)}:focus-visible{outline:3px solid var(--focus,#AA85B1);outline-offset:4px}"
@@ -57,10 +57,10 @@
   "narrative": {
     "overview": "Template ARCKH� com referência de robô preto e dourado fornecida pelo usuário.",
     "dos": [
-      "Preserve a proporçêo da capa e o contraste nos dois temas."
+      "Preserve a proporção da capa e o contraste nos dois temas."
     ],
     "donts": [
-      "Nêo apresente tokens processados como custo."
+      "Não apresente tokens processados como custo."
     ]
   }
 }
