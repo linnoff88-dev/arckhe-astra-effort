@@ -40,6 +40,6 @@ See [`content.md`](content.md).
 
 ## Files
 
-- [`Astra-Effort-Super-Guide.pdf`](files/Astra-Effort-Super-Guide.pdf)
-- [`Astra-Super-Guide.zip`](files/Astra-Super-Guide.zip)
+- [`Astra-Effort-Super-Guide.pdf`](https://linnoff88-dev.github.io/arckhe-astra-effort/)
+- [`Astra-Super-Guide.zip`](https://linnoff88-dev.github.io/arckhe-astra-effort/)
 

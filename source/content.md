@@ -1,7 +1,7 @@
 # GPT-6 Astra Effort Super Guide
-📎 **File:** [`Astra-Effort-Super-Guide.pdf`](files/Astra-Effort-Super-Guide.pdf)
+📎 **File:** [`Astra-Effort-Super-Guide.pdf`](https://linnoff88-dev.github.io/arckhe-astra-effort/)
 
-📎 **File:** [`Astra-Super-Guide.zip`](files/Astra-Super-Guide.zip)
+📎 **File:** [`Astra-Super-Guide.zip`](https://linnoff88-dev.github.io/arckhe-astra-effort/)
 
 ---
 

@@ -65,7 +65,7 @@ python3 -m venv .venv
 .venv/bin/python scripts/build_docs.py
 ```
 
-The Portuguese PDF was generated from `guia/leitura.html` with Chromium, in A4; the page also has print styles for exporting from the browser. The landing HTML is maintained directly in `guia/index.html`. GitHub Pages publishes the static files through [.github/workflows/pages.yml](.github/workflows/pages.yml).
+The Portuguese PDF was generated from `guia/leitura.html` with Chromium, in A4; the page also has print styles for exporting from the browser. The landing HTML is maintained directly in `guia/index.html`. GitHub Pages publishes the static files through [https://linnoff88-dev.github.io/arckhe-astra-effort/](https://linnoff88-dev.github.io/arckhe-astra-effort/).
 
 ## Integrity and origin
 

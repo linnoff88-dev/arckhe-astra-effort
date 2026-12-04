@@ -20,7 +20,7 @@ O projeto reúne a tradução do kit e materiais complementares enviados pelo us
 
 Medium foi a preferência inicial do autor **para esta tarefa de pesquisa e construção**. Tempos são observações individuais; tokens processados incluem entrada em cache e **não representam custo financeiro**. Ultra foi a condição com delegação habilitada.
 
-**Ver também:** [Esforço na prática](https://linnoff88-dev.github.io/arckhe-astra-effort/guia/esforco/), no repositório `modelos`. A página cruza estes dados com um teste do Claude Opus 5.5 por nível de esforço. É uma referência externa e não altera esta tradução.
+**Ver também:** [Esforço na prática](https://linnoff88-dev.github.io/arckhe-astra-effort/guia/), no repositório `modelos`. A página cruza estes dados com um teste do Claude Opus 5.5 por nível de esforço. É uma referência externa e não altera esta tradução.
 
 ## Biblioteca
 
@@ -65,7 +65,7 @@ python3 -m venv .venv
 .venv/bin/python scripts/build_docs.py
 ```
 
-O PDF em português foi gerado a partir de `guia/leitura.html` com Chromium, em A4; a página também tem estilos de impressão para exportar pelo navegador. O HTML da landing é mantido diretamente em `guia/index.html`. O GitHub Pages publica os arquivos estáticos por [.github/workflows/pages.yml](.github/workflows/pages.yml).
+O PDF em português foi gerado a partir de `guia/leitura.html` com Chromium, em A4; a página também tem estilos de impressão para exportar pelo navegador. O HTML da landing é mantido diretamente em `guia/index.html`. O GitHub Pages publica os arquivos estáticos por [https://linnoff88-dev.github.io/arckhe-astra-effort/](https://linnoff88-dev.github.io/arckhe-astra-effort/).
 
 ## Integridade e origem
 
