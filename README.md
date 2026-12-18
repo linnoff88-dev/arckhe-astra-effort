@@ -65,7 +65,7 @@ python3 -m venv .venv
 .venv/bin/python scripts/build_docs.py
 ```
 
-O PDF em português foi gerado a partir de `guia/leitura.html` com Chromium, em A4; a página também tem estilos de impressão para exportar pelo navegador. O HTML da landing é mantido diretamente em `guia/index.html`. O GitHub Pages publica os arquivos estáticos por [https://linnoff88-dev.github.io/arckhe-astra-effort/](https://linnoff88-dev.github.io/arckhe-astra-effort/).
+O PDF em português foi gerado a partir de `guia/leitura.html` com Chromium, em A4; a página também tem estilos de impressão para exportar pelo navegador. O HTML da landing é mantido diretamente em `guia/index.html`. O GitHub Pages publica os arquivos estáticos por [https://linnoff88-dev.github.io/arckhe-astra-effort/guia/](https://linnoff88-dev.github.io/arckhe-astra-effort/guia/).
 
 ## Integridade e origem
 
